@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o GalaxyA36ProCamera.zip
+        run: unzip -o GalaxyA36ProCamera (4).zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
